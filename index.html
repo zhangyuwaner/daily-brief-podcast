@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>每日早报播客</title>
+<link rel="alternate" type="application/rss+xml" title="每日早报播客" href="feed.xml">
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; font-family: -apple-system, "PingFang SC", "MiSans", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif;
+         background: #f5f6f8; color: #1d2330; line-height: 1.6; }
+  main { max-width: 680px; margin: 0 auto; padding: 20px 16px 48px; }
+  header { display: flex; gap: 14px; align-items: center; margin-bottom: 16px; }
+  .cover { width: 84px; height: 84px; border-radius: 14px; }
+  h1 { font-size: 1.5rem; margin: 0; }
+  .by { color: #667; margin: 2px 0 0; font-size: .9rem; }
+  .sub { background: #fff; border-radius: 14px; padding: 14px 16px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .sub p { margin: 0 0 8px; font-size: .95rem; }
+  .row { display: flex; gap: 8px; }
+  .row input { flex: 1; min-width: 0; padding: 9px 10px; border: 1px solid #ccd; border-radius: 9px; font-size: .9rem; background: #fafafa; color: inherit; }
+  button { padding: 9px 14px; border: 0; border-radius: 9px; background: #e89234; color: #fff; font-size: .95rem; }
+  .ep { background: #fff; border-radius: 14px; padding: 14px 16px; margin-top: 14px; box-shadow: 0 1px 3px rgba(0,0,0,.08); }
+  .ep h2 { font-size: 1.1rem; margin: 0 0 4px; }
+  .meta { color: #667; font-size: .85rem; margin: 0 0 8px; }
+  audio { width: 100%; }
+  .sum { font-size: .92rem; margin: 8px 0 4px; }
+  .dl { margin: 4px 0 0; font-size: .85rem; }
+  a { color: #c2701a; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #14171d; color: #e6e8ec; }
+    .sub, .ep { background: #1e222b; box-shadow: none; }
+    .row input { background: #14171d; border-color: #3a4050; }
+    .by, .meta { color: #99a; }
+  }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img class="cover" src="cover.png" alt="封面">
+    <div><h1>每日早报播客</h1><p class="by">晨报使臣-若晖 · 共 1 期</p></div>
+  </header>
+  <section class="sub">
+    <p><strong>RSS 订阅地址</strong>（复制后在 AntennaPod 等播客 App 里「通过链接添加播客」）：</p>
+    <div class="row">
+      <input id="feed" type="text" readonly value="https://zhangyuwaner.github.io/daily-brief-podcast/feed.xml">
+      <button id="copy" type="button">复制</button>
+    </div>
+  </section>
+    <article class="ep" id="2026-12-27">
+      <h2>2026-12-27 每日早报播客</h2>
+      <p class="meta">2026-12-27 · 时长 2:19 · 2.1 MB</p>
+      <audio controls preload="none" src="episodes/brief-2026-12-27.mp3"></audio>
+      <p class="sum">今日要点：Codex 圣诞第二轮全局用量重置提前落地；7 款大模型自我改进实测 5 轮内提分、30 轮后停滞；《阴阳师》×《魔卡少女樱》联动第二弹 12 月 30 日开启。GitHub 热门：freebie-radar、reverse-api-engineer、agent-sprite-forge。优惠：Epic 喜加一《UNBEATABLE》12 月 28 日 00:00 截止，Steam 冬促至 1 月 5 日。接触网知识点：停电作业安全距离、作业车平台移动速度、吊弦偏移标准。</p>
+      <p class="dl"><a href="episodes/brief-2026-12-27.mp3" download>下载 MP3</a></p>
+    </article>
+</main>
+<script>
+(function () {
+  var btn = document.getElementById('copy'), inp = document.getElementById('feed');
+  btn.addEventListener('click', function () {
+    function done() { btn.textContent = '已复制'; setTimeout(function () { btn.textContent = '复制'; }, 1500); }
+    if (navigator.clipboard && window.isSecureContext) {
+      navigator.clipboard.writeText(inp.value).then(done, fallback);
+    } else { fallback(); }
+    function fallback() { inp.select(); inp.setSelectionRange(0, 999); try { document.execCommand('copy'); done(); } catch (err) {} }
+  });
+})();
+</script>
+</body>
+</html>
