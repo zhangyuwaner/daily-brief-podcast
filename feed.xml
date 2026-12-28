@@ -21,7 +21,20 @@
       <title>每日早报播客</title>
       <link>https://zhangyuwaner.github.io/daily-brief-podcast/</link>
     </image>
-    <lastBuildDate>Sun, 27 Dec 2026 18:15:37 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 06:56:26 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-29 每日早报播客</title>
+      <description>Codex第三轮重置落地及iOS实时预览上线、光遇明日停服更新、跨年寒潮预警，外加3个GitHub热门项目、Epic喜加一与3条接触网知识点。</description>
+      <itunes:summary>Codex第三轮重置落地及iOS实时预览上线、光遇明日停服更新、跨年寒潮预警，外加3个GitHub热门项目、Epic喜加一与3条接触网知识点。</itunes:summary>
+      <link>https://zhangyuwaner.github.io/daily-brief-podcast/#2026-12-29</link>
+      <guid isPermaLink="false">daily-brief-podcast-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:56:26 +0800</pubDate>
+      <enclosure url="https://zhangyuwaner.github.io/daily-brief-podcast/episodes/brief-2026-12-29.mp3" length="2623148" type="audio/mpeg" />
+      <itunes:duration>2:44</itunes:duration>
+      <itunes:author>晨报使臣-若晖</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-28 每日早报播客</title>
       <description>Codex 圣诞第三轮重置预告、Google AI Studio 外部助手免费部署、MinerU 与 Horizon 等 GitHub 热榜项目、Epic 限免《纪念碑谷 3》与 Claude 双倍用量，以及三条普速接触网规章要点。</description>
