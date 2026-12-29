@@ -21,7 +21,20 @@
       <title>每日早报播客</title>
       <link>https://zhangyuwaner.github.io/daily-brief-podcast/</link>
     </image>
-    <lastBuildDate>Tue, 29 Dec 2026 06:56:26 +0800</lastBuildDate>
+    <lastBuildDate>Wed, 30 Dec 2026 07:00:15 +0800</lastBuildDate>
+    <item>
+      <title>2026-12-30 每日早报播客</title>
+      <description>Qwen Code v0.34.0、阴阳师小樱联动、B站跨年晚会、寒潮蓝色预警；GitHub热榜agent-sprite-forge/raea/impeccable；Epic喜加一与潜水员戴夫DLC下架；普速接触网高空车梯与承力索/接触线标准。</description>
+      <itunes:summary>Qwen Code v0.34.0、阴阳师小樱联动、B站跨年晚会、寒潮蓝色预警；GitHub热榜agent-sprite-forge/raea/impeccable；Epic喜加一与潜水员戴夫DLC下架；普速接触网高空车梯与承力索/接触线标准。</itunes:summary>
+      <link>https://zhangyuwaner.github.io/daily-brief-podcast/#2026-12-30</link>
+      <guid isPermaLink="false">daily-brief-podcast-2026-12-30</guid>
+      <pubDate>Wed, 30 Dec 2026 07:00:15 +0800</pubDate>
+      <enclosure url="https://zhangyuwaner.github.io/daily-brief-podcast/episodes/brief-2026-12-30.mp3" length="2594732" type="audio/mpeg" />
+      <itunes:duration>2:42</itunes:duration>
+      <itunes:author>晨报使臣-若晖</itunes:author>
+      <itunes:explicit>false</itunes:explicit>
+      <itunes:episodeType>full</itunes:episodeType>
+    </item>
     <item>
       <title>2026-12-29 每日早报播客</title>
       <description>Codex第三轮重置落地及iOS实时预览上线、光遇明日停服更新、跨年寒潮预警，外加3个GitHub热门项目、Epic喜加一与3条接触网知识点。</description>
