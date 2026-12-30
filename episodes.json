@@ -1,6 +1,15 @@
 {
   "episodes": [
     {
+      "date": "2026-12-31",
+      "title": "2026-12-31 每日早报播客",
+      "summary": "Codex圣诞收官轮全局重置、阿里Qwen-Audio-4发布、光遇跨年夜与元旦铁路运输启动，附3个GitHub热门项目、Epic限免与3条接触网知识点。",
+      "filename": "brief-2026-12-31.mp3",
+      "size_bytes": 2852396,
+      "duration_sec": 178.25,
+      "pub_date": "Thu, 31 Dec 2026 07:00:05 +0800"
+    },
+    {
       "date": "2026-12-30",
       "title": "2026-12-30 每日早报播客",
       "summary": "Qwen Code v0.34.0、阴阳师小樱联动、B站跨年晚会、寒潮蓝色预警；GitHub热榜agent-sprite-forge/raea/impeccable；Epic喜加一与潜水员戴夫DLC下架；普速接触网高空车梯与承力索/接触线标准。",
